@@ -1,0 +1,12 @@
+.btn:hover{
+    background-color: blue;
+}
+.btn:active{
+    background-color: brown;
+}
+.btn2:visited{
+    color: blueviolet;
+}
+.btn:focus{
+    background-color: aqua;
+}
